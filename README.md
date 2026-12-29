@@ -668,7 +668,7 @@ It is currently being rewritten into a **one-command install** instead of forty 
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#17343](https://github.com/langflow-ai/langflow/pull/17343) in [langflow-ai/langflow](https://github.com/langflow-ai/langflow)
+1. 💪 Opened PR [#164981](https://github.com/python/cpython/pull/164981) in [python/cpython](https://github.com/python/cpython)
 <!--END_SECTION:activity-->
 
 <details>
