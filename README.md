@@ -668,7 +668,7 @@ It is currently being rewritten into a **one-command install** instead of forty 
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#164981](https://github.com/python/cpython/pull/164981#issuecomment-8217091046) in [python/cpython](https://github.com/python/cpython)
+1. 🗣 Commented on [#200768](https://github.com/home-assistant/core/pull/200768#issuecomment-8237167267) in [home-assistant/core](https://github.com/home-assistant/core)
 <!--END_SECTION:activity-->
 
 <details>
