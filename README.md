@@ -668,7 +668,7 @@ It is currently being rewritten into a **one-command install** instead of forty 
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#164981](https://github.com/python/cpython/pull/164981#issuecomment-8199549285) in [python/cpython](https://github.com/python/cpython)
+1. 🗣 Commented on [#164981](https://github.com/python/cpython/pull/164981#issuecomment-8208255585) in [python/cpython](https://github.com/python/cpython)
 <!--END_SECTION:activity-->
 
 <details>
